@@ -1,0 +1,1 @@
+Welcome to the ascii-combat wiki!
