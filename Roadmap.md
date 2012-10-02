@@ -6,6 +6,8 @@ Current ASCII Combat version: **0.3.0**
 
 # 0.4.0
 * **[DONE]** Improve the options menu
+* Introduce a human-readable configuration file format
+* Clean up the code, break down large functions into several smaller ones
 * Add more basic stuff to the player struct (weapons, upgrade level, direction, ...)
 * Create functions to control the player level/score calculation
 * Fill the inventory with dummy items (inventory design mockup)
