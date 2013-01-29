@@ -7,7 +7,7 @@ Current ASCII Combat version: **0.3.0**
 # 0.4.0
 * **[DONE]** Improve the options menu
 * **[DONE]** XDG Base Directory Specification support
-* Introduce a human-readable configuration file format
+* **[DONE]** Introduce a human-readable configuration file format
 * **[DONE]** Clean up the code, break down large functions into several smaller ones
 * Add more basic stuff to the player struct (weapons, upgrade level, direction, ...)
 * Create functions to control the player level/score calculation
